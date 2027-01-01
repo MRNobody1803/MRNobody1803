@@ -58,7 +58,7 @@
     text-anchor="middle"
     class="number"
 >
-    0
+    1
 </text>
 
 <text
@@ -79,7 +79,7 @@
     text-anchor="middle"
     class="number"
 >
-    19
+    1
 </text>
 
 <text
@@ -100,7 +100,7 @@
     text-anchor="middle"
     class="number"
 >
-    1001
+    1
 </text>
 
 <text
@@ -119,7 +119,7 @@
     text-anchor="middle"
     class="year"
 >
-    2026
+    2027
 </text>
 
 </svg>
